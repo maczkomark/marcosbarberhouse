@@ -1,0 +1,27 @@
+{
+  "name": "Marco's Barberhouse Szombathely",
+  "short_name": "Marco's Barberhouse",
+  "description": "Borbély és férfi fodrász Szombathelyen",
+  "lang": "hu",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#0d0f0e",
+  "theme_color": "#0d0f0e",
+  "icons": [
+    {
+      "src": "assets/img/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/img/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

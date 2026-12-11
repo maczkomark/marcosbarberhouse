@@ -1,0 +1,57 @@
+# Marco's Barberhouse Szombathely
+
+> Borbély és férfi fodrász Szombathelyen, a Széll Kálmán utca 22. alatt (9700 Szombathely). Fade és skin fade, klasszikus férfi hajvágás, szakállvágás, Full Service és gyerek hajvágás. Két borbély: Forgács Márkó és Vajda Dominik. Időpontra dolgozunk, online foglalással.
+
+## Alapadatok
+
+- Név: Marco's Barberhouse Szombathely (barbershop, borbélyszalon)
+- Cím: 9700 Szombathely, Széll Kálmán utca 22., Magyarország
+- Térkép: https://www.google.com/maps/search/?api=1&query=Sz%C3%A9ll%20K%C3%A1lm%C3%A1n%20utca%2022%2C%209700%20Szombathely
+- Forgács Márkó (borbély): telefon +36 70 578 0012, e-mail forgacsmarko4@gmail.com
+- Vajda Dominik (borbély): telefon +36 70 754 2508, e-mail komlati1122@icloud.com
+- Időpontfoglalás: https://marc-s-barberhouse.mmdigital.hu/foglalas
+- Nyitvatartás: időpontra dolgozunk; a szabad időpontok a foglalóban láthatók
+- Facebook: https://www.facebook.com/marcosbarberhouse/
+- Weboldal: https://maczkomark.github.io/marcosbarberhouse/
+
+## Szolgáltatások és árak (forint)
+
+- Hajvágás: 5 700 Ft, 30 perc. Fade, klasszikus vagy modern férfi frizura, mosással és formázással.
+- Szakállvágás: 3 200 Ft, 20 perc. Szakáll igazítása, formára vágása és éles kontúrok.
+- Haj + Szakállvágás: 7 700 Ft, 45 perc. Frizura és szakáll egy alkalommal, egymáshoz igazítva.
+- Full Service: 9 700 Ft, 60 perc. Haj és szakáll egy teljes órában, a legapróbb részletekig.
+- Gyerek hajvágás: 4 300 Ft, 30 perc. Türelmes, gyors vágás a legkisebbeknek is.
+
+## Oldalak
+
+- [Borbély Szombathely – Marco's Barberhouse | Fade, férfi hajvágás, szakáll](https://maczkomark.github.io/marcosbarberhouse/): Barbershop Szombathelyen, a Széll Kálmán u. 22-ben. Fade, skin fade, klasszikus férfi hajvágás (5 700 Ft), szakállvágás, gyerek hajvágás. Foglalj időpontot online!
+- [Hajvágás és szakállvágás árak Szombathely – Marco's Barberhouse](https://maczkomark.github.io/marcosbarberhouse/hajvagas-szakallvagas-arak/): Borbély árak Szombathelyen: hajvágás 5 700 Ft, szakállvágás 3 200 Ft, haj + szakáll 7 700 Ft, Full Service, gyerek hajvágás. Fade-szótár és online foglalás.
+- [Munkáink – férfi frizurák, skin fade, szakáll | Marco's Barberhouse Szombathely](https://maczkomark.github.io/marcosbarberhouse/munkaink-ferfi-frizurak/): Galéria a Marco's Barberhouse munkáiból: skin fade, low fade, slick back, pompadour, göndör haj, borotvált minták és szakállvágás Szombathelyen.
+- [Borbélyaink: Forgács Márkó és Vajda Dominik – Marco's Barberhouse Szombathely](https://maczkomark.github.io/marcosbarberhouse/borbelyaink/): Ismerd meg a Marco's Barberhouse borbélyait: Forgács Márkó és Vajda Dominik. Fade, skin fade, klasszikus férfi hajvágás és szakállvágás Szombathelyen.
+- [Kapcsolat, időpontfoglalás – Marco's Barberhouse, Szombathely, Széll Kálmán u. 22.](https://maczkomark.github.io/marcosbarberhouse/kapcsolat/): Marco's Barberhouse borbély, 9700 Szombathely, Széll Kálmán utca 22. Márkó: +36 70 578 0012, Dominik: +36 70 754 2508. Foglalj időpontot online vagy telefonon.
+
+## Gyakori kérdések
+
+### Hogyan tudok időpontot foglalni?
+A legegyszerűbb az online foglaló: kiválasztod a szolgáltatást és a szabad időpontot, és kész. Telefonon is foglalhatsz: Márkó a +36 70 578 0012, Dominik a +36 70 754 2508 számon érhető el.
+
+### Mennyibe kerül egy férfi hajvágás nálatok?
+A hajvágás 5 700 Ft (30 perc), haj és szakáll együtt 7 700 Ft. Szakállvágás 3 200 Ft, Full Service 9 700 Ft, gyerek hajvágás 4 300 Ft. A teljes árlista az Árak oldalon van.
+
+### Hol található a Marco's Barberhouse?
+Szombathelyen, a Széll Kálmán utca 22. szám alatt (9700). Útvonaltervezés a Google Térképen.
+
+### Vállaltok gyerek hajvágást?
+Igen. A gyerek hajvágás 4 300 Ft, és 30 percet szánunk rá, hogy ne kelljen sietni.
+
+### Mi az a fade, és melyiket kérjem?
+A fade olyan átmenet, amelyben a haj a halánték és a tarkó felé fokozatosan rövidül, akár egészen a bőrig (ez a skin fade). Attól függően, hol kezdődik az átmenet, low, mid vagy high fade-ről beszélünk. Ha nem vagy biztos benne, hozz egy képet, és a székben megbeszéljük.
+
+### Kell előre időpontot foglalni?
+Érdemes. Időpontra dolgozunk, így ha foglalsz, nem kell várnod, és biztosan lesz rád időnk.
+
+## Egyéb
+
+- [Impresszum](https://maczkomark.github.io/marcosbarberhouse/impresszum.html)
+- [Adatkezelési tájékoztató](https://maczkomark.github.io/marcosbarberhouse/adatkezeles.html)
+- A weboldalt az MM Digital készítette: https://mmdigital.hu

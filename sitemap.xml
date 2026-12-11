@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://maczkomark.github.io/marcosbarberhouse/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://maczkomark.github.io/marcosbarberhouse/assets/img/foto/forgacs-marko-borbely-szombathely-820.webp</image:loc></image:image>
+    <image:image><image:loc>https://maczkomark.github.io/marcosbarberhouse/assets/img/foto/marko-ferfi-hajvagas-ollo-820.webp</image:loc></image:image>
+    <image:image><image:loc>https://maczkomark.github.io/marcosbarberhouse/assets/img/foto/vajda-dominik-borbely-820.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://maczkomark.github.io/marcosbarberhouse/hajvagas-szakallvagas-arak/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://maczkomark.github.io/marcosbarberhouse/munkaink-ferfi-frizurak/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://maczkomark.github.io/marcosbarberhouse/assets/img/foto/forgacs-marko-borbely-szombathely-820.webp</image:loc></image:image>
+    <image:image><image:loc>https://maczkomark.github.io/marcosbarberhouse/assets/img/foto/marko-ferfi-hajvagas-ollo-820.webp</image:loc></image:image>
+    <image:image><image:loc>https://maczkomark.github.io/marcosbarberhouse/assets/img/foto/marko-gondor-haj-formazas-820.webp</image:loc></image:image>
+    <image:image><image:loc>https://maczkomark.github.io/marcosbarberhouse/assets/img/foto/fade-hajvagas-mintaval-820.webp</image:loc></image:image>
+    <image:image><image:loc>https://maczkomark.github.io/marcosbarberhouse/assets/img/foto/low-fade-hatrafesult-frizura-820.webp</image:loc></image:image>
+    <image:image><image:loc>https://maczkomark.github.io/marcosbarberhouse/assets/img/foto/rovid-hajvagas-fade-vonalakkal-820.webp</image:loc></image:image>
+    <image:image><image:loc>https://maczkomark.github.io/marcosbarberhouse/assets/img/foto/vajda-dominik-borbely-820.webp</image:loc></image:image>
+    <image:image><image:loc>https://maczkomark.github.io/marcosbarberhouse/assets/img/foto/skin-fade-oldalvalasztek-820.webp</image:loc></image:image>
+    <image:image><image:loc>https://maczkomark.github.io/marcosbarberhouse/assets/img/foto/slick-back-skin-fade-szakall-820.webp</image:loc></image:image>
+    <image:image><image:loc>https://maczkomark.github.io/marcosbarberhouse/assets/img/foto/gondor-haj-fade-mintaval-820.webp</image:loc></image:image>
+    <image:image><image:loc>https://maczkomark.github.io/marcosbarberhouse/assets/img/foto/pompadour-skin-fade-820.webp</image:loc></image:image>
+    <image:image><image:loc>https://maczkomark.github.io/marcosbarberhouse/assets/img/foto/mid-fade-rovid-felso-820.webp</image:loc></image:image>
+    <image:image><image:loc>https://maczkomark.github.io/marcosbarberhouse/assets/img/foto/slick-back-low-fade-820.webp</image:loc></image:image>
+    <image:image><image:loc>https://maczkomark.github.io/marcosbarberhouse/assets/img/foto/valasztekos-skin-fade-820.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://maczkomark.github.io/marcosbarberhouse/borbelyaink/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://maczkomark.github.io/marcosbarberhouse/kapcsolat/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+</urlset>
